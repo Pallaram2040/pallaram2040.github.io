@@ -5,81 +5,94 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Palla Ramcharan - ECE Student | Portfolio</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif;scroll-behavior:smooth}
 body{background:#050816;color:white}
-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 30px;background:#0a0e2a;position:sticky;top:0}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 30px;background:rgba(10,14,42,.95);position:sticky;top:0;z-index:99}
 nav b{font-size:22px}nav b span{color:#00E5FF}
 nav a{color:#ccc;text-decoration:none;margin-left:20px;font-weight:600}
-.hero{text-align:center;padding:80px 20px;background:linear-gradient(125deg,#050816,#12002f,#001f3f,#2b0057)}
-.hero h1{font-size:52px;line-height:1.2}.hero h1 span{color:#00E5FF}
-.hero p{color:#ddd;font-size:19px;max-width:700px;margin:20px auto}
-.btn{display:inline-block;padding:14px 28px;border-radius:30px;background:linear-gradient(90deg,#00E5FF,#B388FF);color:white;text-decoration:none;font-weight:800;margin:10px}
+.hero{text-align:center;padding:90px 20px;background:linear-gradient(125deg,#050816,#12002f,#001f3f,#2b0057)}
+.avatar{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg,#00E5FF,#B388FF);display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900;margin:0 auto 20px}
+.hero h1{font-size:54px;line-height:1.2}.hero h1 span{background:linear-gradient(90deg,#00E5FF,#B388FF,#FF80AB);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#ddd;font-size:19px;max-width:750px;margin:20px auto;line-height:1.7}
+.btn{display:inline-block;padding:14px 28px;border-radius:30px;background:linear-gradient(90deg,#00E5FF,#B388FF);color:white;text-decoration:none;font-weight:800;margin:8px}
 .btn2{background:transparent;border:2px solid white}
-section{max-width:1000px;margin:auto;padding:50px 20px}
-h2{font-size:32px;text-align:center;margin-bottom:10px}.sub{text-align:center;color:#aaa;margin-bottom:30px}
+.stats{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stat{background:#ffffff14;border:1px solid #ffffff33;border-radius:18px;padding:16px 26px}
+.stat b{font-size:26px;color:#00E5FF;display:block}
+section{max-width:1050px;margin:auto;padding:60px 20px}
+h2{font-size:34px;text-align:center;margin-bottom:10px}.sub{text-align:center;color:#aaa;margin-bottom:35px}
 .cards{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
-.card{background:#ffffff12;border:1px solid #ffffff33;border-radius:20px;padding:25px;width:300px}
-.card h3{margin-bottom:10px}.card p{color:#ccc;line-height:1.6}
-.tag{display:inline-block;background:#ffffff20;padding:6px 14px;border-radius:20px;margin:5px 5px 0 0;font-size:14px}
-footer{text-align:center;padding:30px;color:#aaa;border-top:1px solid #ffffff22}
+.card{background:#ffffff10;border:1px solid #ffffff2e;border-radius:22px;padding:26px;width:320px;transition:.3s}
+.card:hover{transform:translateY(-8px);border-color:#00E5FF}
+.card p{color:#ccc;line-height:1.7;margin:10px 0}
+.tag{display:inline-block;background:#ffffff20;padding:6px 14px;border-radius:20px;margin:4px;font-size:14px}
+.skill{max-width:700px;margin:18px auto}
+.skill span{display:flex;justify-content:space-between;margin-bottom:6px}
+.bar{height:12px;background:#ffffff20;border-radius:20px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,#00E5FF,#00FF88);border-radius:20px}
+.timeline{max-width:700px;margin:auto}
+.step{background:#ffffff10;border-left:4px solid #00E5FF;border-radius:14px;padding:18px;margin:14px 0}
+.step p{color:#ccc;margin-top:5px;line-height:1.6}
+.about{max-width:750px;margin:auto;text-align:center;color:#ccc;line-height:1.9;font-size:17px}
+footer{text-align:center;padding:35px;color:#aaa;border-top:1px solid #ffffff22}
+footer a{color:#00E5FF;text-decoration:none}
 </style>
 </head>
 <body>
 
-<nav><b>PALLA RAMCHARAN<span>.</span></b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a></div></nav>
+<nav><b>PALLA RAMCHARAN<span>.</span></b><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a></div></nav>
 
 <div class="hero">
+<div class="avatar">PR</div>
 <p>👋 Hello, I am</p>
 <h1>Palla Ramcharan<br><span>ECE Student</span></h1>
-<p>Learning Python by building real projects. Creator of Future Predictor 2040 - a live website for every human. GATE 2028 Aspirant.</p>
-<a class="btn" href="#projects">View My Projects ↓</a>
-<a class="btn btn2" href="https://github.com/pallaram2040" target="_blank">【entity-GitHub¦canonical_name=GitHub】 ↗</a>
+<p>Learning Python by building real projects. Creator of Future Predictor 2040 - a live website for every human. GATE 2028 Aspirant with a dream to join 【entity-ISRO¦canonical_name=ISRO】.</p>
+<a class="btn" href="https://future-predictor-2040-rgjvw7pu6hc8zy69utmhjg.streamlit.app/" target="_blank">View Live Website ↗</a>
+<a class="btn btn2" href="#projects">My Projects ↓</a>
+<div class="stats">
+<div class="stat"><b>2nd Year</b>BTech ECE</div>
+<div class="stat"><b>9.0</b>CGPA</div>
+<div class="stat"><b>3+</b>Projects</div>
+<div class="stat"><b>2028</b>GATE Goal</div>
 </div>
+</div>
+
+<section id="about">
+<h2>👋 About Me</h2><p class="sub">Genuine story, no fake words</p>
+<p class="about">I am a second-year Electronics and Communication Engineering student. I do not know everything yet, but I learn by building real things. I started learning Python by creating websites that real people can use. My dream is to crack GATE 2028 and become a Scientist / Engineer at 【entity-ISRO¦canonical_name=ISRO】. I believe one small step daily becomes a big victory by 2040.</p>
+</section>
 
 <section id="projects">
 <h2>🚀 My Projects</h2><p class="sub">Real projects, built step by step</p>
 <div class="cards">
-<div class="card">
-<h3>🔮 Future Predictor 2040</h3>
-<p>A positive website for every human. Get hope, solution and a plan until 2040. With PDF Hope Report.</p><br>
-<span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Live Website</span><br><br>
-<a class="btn" href="https://github.com/pallaram2040/FUTURE-PREDICTOR-2040" target="_blank">View Project ↗</a>
-</div>
-<div class="card">
-<h3>🎓 Lecture Translator</h3>
-<p>A website that takes lecture audio and creates translated notes in any language.</p><br>
-<span class="tag">Python</span><span class="tag">Learning Project</span><br><br>
-<a class="btn" href="https://github.com/pallaram2040" target="_blank">View on 【entity-GitHub¦canonical_name=GitHub】 ↗</a>
-</div>
-<div class="card">
-<h3>🚦 Traffic Signals Project</h3>
-<p>Traffic signal simulation built with HTML, CSS and JavaScript.</p><br>
-<span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><br><br>
-<a class="btn" href="https://github.com/pallaram2040" target="_blank">View on 【entity-GitHub¦canonical_name=GitHub】 ↗</a>
-</div>
+<div class="card"><h3>🔮 Future Predictor 2040</h3><p>A positive live website for every human. Get hope, solution, Future Score, 2040 timeline and PDF Hope Report.</p><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Live</span><br><br><a class="btn" href="https://future-predictor-2040-rgjvw7pu6hc8zy69utmhjg.streamlit.app/" target="_blank">View Live Website ↗</a></div>
+<div class="card"><h3>🎓 Lecture Translator</h3><p>A website that takes lecture audio and creates translated notes. Translate any language to any language.</p><span class="tag">Python</span><span class="tag">Learning</span><br><br><a class="btn" href="https://github.com/pallaram2040" target="_blank">View Code ↗</a></div>
+<div class="card"><h3>🚦 Traffic Signals</h3><p>Traffic signal simulation project built with HTML, CSS and JavaScript.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><br><br><a class="btn" href="https://github.com/pallaram2040" target="_blank">View Code ↗</a></div>
 </div>
 </section>
 
 <section id="skills">
-<h2>🛠️ Skills I Am Learning</h2><p class="sub">Genuine skills, learning every day</p>
-<div style="text-align:center">
-<span class="tag">Python - Learning</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript - Learning</span><span class="tag">Git & 【entity-GitHub¦canonical_name=GitHub】</span><span class="tag">Electronics - ECE</span>
+<h2>🛠️ Skills I Am Learning</h2><p class="sub">Honest level, improving every day</p>
+<div class="skill"><span><b>Python</b><b>Learning - 40%</b></span><div class="bar"><div class="fill" style="width:40%"></div></div></div>
+<div class="skill"><span><b>HTML / CSS</b><b>50%</b></span><div class="bar"><div class="fill" style="width:50%"></div></div></div>
+<div class="skill"><span><b>JavaScript</b><b>Learning - 30%</b></span><div class="bar"><div class="fill" style="width:30%"></div></div></div>
+<div class="skill"><span><b>Electronics (ECE)</b><b>60%</b></span><div class="bar"><div class="fill" style="width:60%"></div></div></div>
+<div class="skill"><span><b>Git & GitHub</b><b>50%</b></span><div class="bar"><div class="fill" style="width:50%"></div></div></div>
+</section>
+
+<section id="journey">
+<h2>🗓️ My Journey</h2><p class="sub">2026 to 2028 roadmap</p>
+<div class="timeline">
+<div class="step"><b>2026 - Building Projects 🌱</b><p>Future Predictor 2040 live, Lecture Translator, portfolio created.</p></div>
+<div class="step"><b>2027 - Strong Foundation 📚</b><p>Python strong, ECE core subjects, GATE preparation starts.</p></div>
+<div class="step"><b>2028 - GATE Exam 🚀</b><p>Write GATE 2028 and move towards ISRO dream.</p></div>
 </div>
 </section>
 
-<section id="about">
-<h2>👋 About Me</h2>
-<p style="text-align:center;color:#ccc;line-height:1.8;max-width:700px;margin:auto">
-I am a second-year ECE student. I do not know everything yet, but I learn by building.
-My goal is GATE 2028 and to become a Scientist / Engineer at 【entity-ISRO¦canonical_name=ISRO】.
-I believe one small step daily becomes a big victory by 2040.
-</p>
-</section>
-
 <footer>
-<b style="color:white">PALLA RAMCHARAN</b><br><br>
-<a href="https://github.com/pallaram2040" style="color:#00E5FF">【entity-GitHub¦canonical_name=GitHub】</a> • <a href="https://github.com/pallaram2040/FUTURE-PREDICTOR-2040" style="color:#00E5FF">Future Predictor 2040</a><br><br>
-© 2026 • Made with Hope
+<b style="color:white;font-size:20px">PALLA RAMCHARAN</b><br><br>
+<a href="https://github.com/pallaram2040">【entity-GitHub¦canonical_name=GitHub】</a> • <a href="https://future-predictor-2040-rgjvw7pu6hc8zy69utmhjg.streamlit.app/">Future Predictor 2040</a> • <a href="https://pallaram2040.github.io">Portfolio</a><br><br>
+© 2026 • Made with Hope • One small step daily
 </footer>
 
 </body>
